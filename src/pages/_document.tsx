@@ -11,7 +11,9 @@ class MyDocument extends Document {
     return (
       <Html>
         <Head>
-        <link rel="shortcut icon" href="/favicon.ico"/>
+          {/* Use the Scrolly logo as favicon - place the image at public/scrolly-logo.png */}
+          <link rel="icon" href="/image.png" />
+          <link rel="shortcut icon" href="/favicon.ico" />
         </Head>
         <body>
           <Main />
